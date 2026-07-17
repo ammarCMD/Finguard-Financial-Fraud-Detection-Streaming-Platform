@@ -63,6 +63,7 @@ The solution simulates a fraud analytics pipeline for a banking or fintech envir
 
 - [fraud_watchlist_file_generator](fraud_watchlist_file_generator) – fraud watchlist sample data.
 - [customers_postgres.sql](customers_postgres.sql) – SQL script to create and load customer data in Neon Postgres.
+- [FinGuard Fraud Detection Monitoring.lvdash.json](FinGuard%20Fraud%20Detection%20Monitoring.lvdash.json) – Databricks dashboard definition for monitoring fraud and transaction insights.
 
 ---
 
@@ -92,6 +93,21 @@ The project includes email notification pipelines that recognize:
 - fraud-card watchlist matches.
 
 Emails are sent using Gmail SMTP with an app password stored in Databricks secrets.
+
+### 5. Monitoring Dashboard
+A Databricks dashboard named FinGuard Fraud Detection Monitoring is included as a JSON definition file: [FinGuard Fraud Detection Monitoring.lvdash.json](FinGuard%20Fraud%20Detection%20Monitoring.lvdash.json).
+
+This dashboard visualizes:
+- total alerts generated today,
+- total transactions observed,
+- average transaction amount,
+- high-risk customers,
+- alert trends over time,
+- alert type breakdown,
+- merchant and payment-channel distributions,
+- and watchlist risk-level summaries.
+
+It is built on the silver and gold tables in the Databricks environment, especially the customer, transaction, fraud watchlist, and alert datasets.
 
 ---
 
@@ -236,6 +252,9 @@ Use [finguard_project/03_autoloader_test.ipynb](finguard_project/03_autoloader_t
 
 ### 4. Configure the fraud watchlist path
 The bronze ingestion pipeline in [finguard_project/finguard_streaming/bronze/fraud_watchlist_bronze.py](finguard_project/finguard_streaming/bronze/fraud_watchlist_bronze.py) reads data from a Databricks volume path. Make sure the source files exist in that location before running the pipeline.
+
+### 5. Import the dashboard
+In Databricks, import the JSON file [FinGuard Fraud Detection Monitoring.lvdash.json](FinGuard%20Fraud%20Detection%20Monitoring.lvdash.json) as a dashboard definition. Once imported, the dashboard will connect to the relevant SQL tables and render the monitoring visuals.
 
 ---
 
