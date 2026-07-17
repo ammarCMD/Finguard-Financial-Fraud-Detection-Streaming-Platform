@@ -1,0 +1,342 @@
+watchlist_id,watch_type,entity_id,risk_level,action,reason_code,reason_description,status,effective_from,reported_by,reported_source,country,city
+wl000001,CARD,5008514036965660,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:00,SOC,Manual,Pakistan,Quetta
+wl000002,CARD,4413337312552350,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:01,SOC,External Feed,Pakistan,Lahore
+wl000003,CARD,5329839542961840,low,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:02,AML Team,External Feed,Pakistan,Islamabad
+wl000004,CARD,4717327980595030,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:04,AML Team,External Feed,Pakistan,RawalPindi
+wl000005,CARD,4260650191792020,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:07,Customer Care,CRM,Pakistan,Sialkot
+wl000006,CARD,4009109391119260,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:12,SOC,Manual,Pakistan,Karachi
+wl000007,CARD,5953506373118040,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:28,AML Team,AML,Pakistan,RawalPindi
+wl000008,CARD,4519832731585140,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:31,AML Team,External Feed,Pakistan,Sialkot
+wl000009,CARD,4910622723626690,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:32,AML Team,Manual,Pakistan,RawalPindi
+wl000010,CARD,5229812099576570,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:33,Customer Care,External Feed,Pakistan,Karachi
+wl000011,CARD,5310720113798440,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:35,SOC,AML,Pakistan,Sialkot
+wl000012,CARD,5456232858842470,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:37,Fraud Team,CRM,Pakistan,Karachi
+wl000013,CARD,5791776334272030,medium,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:41,Customer Care,External Feed,Pakistan,Karachi
+wl000014,CARD,5863144170646250,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:43,Fraud Team,External Feed,Pakistan,Lahore
+wl000015,CARD,5729293143866320,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:49,SOC,AML,Pakistan,Islamabad
+wl000016,CARD,4552457871584150,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:53,SOC,Manual,Pakistan,Karachi
+wl000017,CARD,4645257775478120,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:55,Fraud Team,CRM,Pakistan,RawalPindi
+wl000018,CARD,5487632909279140,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:56,AML Team,Manual,Pakistan,Islamabad
+wl000019,CARD,5004010414596420,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:58,Customer Care,CRM,Pakistan,Islamabad
+wl000020,CARD,5999404389836400,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 9:59,SOC,AML,Pakistan,Karachi
+wl000021,CARD,5806533315377950,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:02,AML Team,External Feed,Pakistan,Lahore
+wl000022,CARD,4391065180170460,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:03,AML Team,AML,Pakistan,Islamabad
+wl000023,CARD,4269312163761820,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:04,Customer Care,CRM,Pakistan,Lahore
+wl000024,CARD,5953766014448560,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:05,AML Team,External Feed,Pakistan,Sialkot
+wl000025,CARD,4254257306624810,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:06,AML Team,External Feed,Pakistan,Karachi
+wl000026,CARD,5047264261212030,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:07,SOC,AML,Pakistan,Karachi
+wl000027,CARD,5940539103717050,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:12,AML Team,AML,Pakistan,Lahore
+wl000028,CARD,4856728727601530,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:21,SOC,CRM,Pakistan,Islamabad
+wl000029,CARD,5443270185106790,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:24,AML Team,External Feed,Pakistan,RawalPindi
+wl000030,CARD,4659152017774900,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:27,Fraud Team,Manual,Pakistan,Quetta
+wl000031,CARD,5095493059660180,medium,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:30,AML Team,Manual,Pakistan,Sialkot
+wl000032,CARD,5696325953278770,medium,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:34,SOC,CRM,Pakistan,RawalPindi
+wl000033,CARD,4138759271256630,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:36,SOC,Manual,Pakistan,Karachi
+wl000034,CARD,5311091939284560,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:40,Customer Care,Manual,Pakistan,Lahore
+wl000035,CARD,4355610399529700,medium,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:48,Fraud Team,CRM,Pakistan,Lahore
+wl000036,CARD,5570836821444880,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:51,SOC,Manual,Pakistan,Sialkot
+wl000037,CARD,5204618723460130,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:53,AML Team,AML,Pakistan,Islamabad
+wl000038,CARD,5524914168601340,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:54,Customer Care,External Feed,Pakistan,Karachi
+wl000039,CARD,5729293143866320,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:55,AML Team,Manual,Pakistan,Lahore
+wl000040,CARD,4627136111554260,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 10:59,Customer Care,CRM,Pakistan,Lahore
+wl000041,CARD,5430391171822780,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:01,Customer Care,AML,Pakistan,Sialkot
+wl000042,CARD,4845218230768100,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:02,Customer Care,Manual,Pakistan,Islamabad
+wl000043,CARD,5916202232883770,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:03,Fraud Team,AML,Pakistan,Lahore
+wl000044,CARD,4894346810548510,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:09,SOC,AML,Pakistan,Islamabad
+wl000045,CARD,4562137213865890,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:11,AML Team,External Feed,Pakistan,Quetta
+wl000046,CARD,5445189520284570,low,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:12,Fraud Team,CRM,Pakistan,Lahore
+wl000047,CARD,5033445056658830,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:13,Customer Care,AML,Pakistan,Quetta
+wl000048,CARD,4826068887189810,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:20,Customer Care,Manual,Pakistan,Sialkot
+wl000049,CARD,5459910229014760,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:21,Fraud Team,CRM,Pakistan,Quetta
+wl000050,CARD,4272405593429670,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:25,Fraud Team,AML,Pakistan,Islamabad
+wl000051,CARD,5618495931034130,low,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:27,Fraud Team,AML,Pakistan,Islamabad
+wl000052,CARD,4900696801867740,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:29,Fraud Team,CRM,Pakistan,Islamabad
+wl000053,CARD,5972154064176920,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:30,SOC,AML,Pakistan,Karachi
+wl000054,CARD,5352904228421020,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:41,Fraud Team,CRM,Pakistan,RawalPindi
+wl000055,CARD,5051553234159590,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:44,Fraud Team,Manual,Pakistan,Islamabad
+wl000056,CARD,4045069176799350,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:46,Fraud Team,Manual,Pakistan,Quetta
+wl000057,CARD,4054119986798070,medium,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:50,SOC,AML,Pakistan,Sialkot
+wl000058,CARD,4926932657327590,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:51,AML Team,CRM,Pakistan,Lahore
+wl000059,CARD,5076502412095790,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:54,Customer Care,AML,Pakistan,Quetta
+wl000060,CARD,4574817006661550,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:55,AML Team,CRM,Pakistan,Lahore
+wl000061,CARD,4193592361337600,low,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 11:56,Fraud Team,External Feed,Pakistan,Karachi
+wl000062,CARD,5947174648877190,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:01,Customer Care,External Feed,Pakistan,Islamabad
+wl000063,CARD,4975147439742920,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:03,Customer Care,CRM,Pakistan,Sialkot
+wl000064,CARD,4990139837354030,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:08,SOC,Manual,Pakistan,RawalPindi
+wl000065,CARD,4009109391119260,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:09,AML Team,CRM,Pakistan,Quetta
+wl000066,CARD,5407663493396500,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:10,Fraud Team,Manual,Pakistan,Karachi
+wl000067,CARD,5097921583503440,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:11,Customer Care,AML,Pakistan,Quetta
+wl000068,CARD,5113989868180970,low,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:25,AML Team,External Feed,Pakistan,Quetta
+wl000069,CARD,4715534820128400,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:31,AML Team,CRM,Pakistan,RawalPindi
+wl000070,CARD,5010651333872620,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:35,Fraud Team,AML,Pakistan,Sialkot
+wl000071,CARD,5133595616420590,low,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:36,AML Team,AML,Pakistan,Quetta
+wl000072,CARD,5951003076205450,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:40,Customer Care,External Feed,Pakistan,Sialkot
+wl000073,CARD,5104584743621300,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:41,Customer Care,CRM,Pakistan,Sialkot
+wl000074,CARD,5134074517133950,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:45,SOC,AML,Pakistan,Lahore
+wl000075,CARD,5339449530067760,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:50,Customer Care,Manual,Pakistan,RawalPindi
+wl000076,CARD,4422319646300400,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:53,AML Team,AML,Pakistan,Sialkot
+wl000077,CARD,5117536170617130,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 12:59,AML Team,External Feed,Pakistan,Islamabad
+wl000078,CARD,5133595616420590,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:01,Fraud Team,CRM,Pakistan,Karachi
+wl000079,CARD,4606853615305150,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:02,Customer Care,Manual,Pakistan,Karachi
+wl000080,CARD,4847609441283330,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:08,Fraud Team,AML,Pakistan,Islamabad
+wl000081,CARD,5067323182971680,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:09,SOC,External Feed,Pakistan,RawalPindi
+wl000082,CARD,4468135926648690,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:10,Fraud Team,Manual,Pakistan,Karachi
+wl000083,CARD,5275208854749290,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:11,SOC,CRM,Pakistan,RawalPindi
+wl000084,CARD,4569040983665520,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:13,AML Team,CRM,Pakistan,RawalPindi
+wl000085,CARD,5110475412126780,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:15,Customer Care,CRM,Pakistan,RawalPindi
+wl000086,CARD,4106987205061490,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:18,AML Team,External Feed,Pakistan,Karachi
+wl000087,CARD,4280598262045050,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:20,Customer Care,Manual,Pakistan,Lahore
+wl000088,CARD,4204339718956900,medium,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:22,Customer Care,Manual,Pakistan,Sialkot
+wl000089,CARD,5729949387430270,low,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:24,AML Team,Manual,Pakistan,Islamabad
+wl000090,CARD,5806533315377950,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:33,Fraud Team,CRM,Pakistan,Karachi
+wl000091,CARD,5758997571130550,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:36,AML Team,External Feed,Pakistan,Sialkot
+wl000092,CARD,5275208854749290,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:37,Fraud Team,AML,Pakistan,Quetta
+wl000093,CARD,4464844941163180,low,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:44,Customer Care,CRM,Pakistan,Karachi
+wl000094,CARD,5025743263039750,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:47,AML Team,AML,Pakistan,Sialkot
+wl000095,CARD,4003296334727270,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:48,AML Team,Manual,Pakistan,Karachi
+wl000096,CARD,5229231067245300,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:50,Customer Care,Manual,Pakistan,Quetta
+wl000097,CARD,4905150267551250,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:51,AML Team,External Feed,Pakistan,Sialkot
+wl000098,CARD,5747226408572160,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:54,AML Team,CRM,Pakistan,Karachi
+wl000099,CARD,5181845184894760,low,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:55,AML Team,AML,Pakistan,Lahore
+wl000100,CARD,5456804473149760,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:58,Fraud Team,CRM,Pakistan,Quetta
+wl000101,CARD,5719855460158510,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 13:59,SOC,Manual,Pakistan,Lahore
+wl000102,CARD,4937346706562720,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:01,SOC,AML,Pakistan,Quetta
+wl000103,CARD,5861634212545080,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:04,SOC,AML,Pakistan,Lahore
+wl000104,CARD,5302321298338160,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:08,Fraud Team,CRM,Pakistan,Lahore
+wl000105,CARD,4926249451475410,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:11,Fraud Team,External Feed,Pakistan,RawalPindi
+wl000106,CARD,4058721055247280,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:13,Fraud Team,AML,Pakistan,RawalPindi
+wl000107,CARD,4535748595325930,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:19,Customer Care,CRM,Pakistan,Lahore
+wl000108,CARD,4878444835488470,low,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:20,SOC,External Feed,Pakistan,Lahore
+wl000109,CARD,5078263337389870,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:24,Fraud Team,Manual,Pakistan,Islamabad
+wl000110,CARD,4468135926648690,medium,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:26,Customer Care,Manual,Pakistan,Sialkot
+wl000111,CARD,4614978403690030,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:28,Fraud Team,External Feed,Pakistan,Quetta
+wl000112,CARD,5250583334303110,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:30,AML Team,CRM,Pakistan,Sialkot
+wl000113,CARD,4614978403690030,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:31,Customer Care,CRM,Pakistan,Lahore
+wl000114,CARD,4847609441283330,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:32,SOC,External Feed,Pakistan,Lahore
+wl000115,CARD,5949708905836680,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:35,AML Team,CRM,Pakistan,Islamabad
+wl000116,CARD,5111615280988510,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:40,SOC,External Feed,Pakistan,Sialkot
+wl000117,CARD,4595749885582980,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:41,SOC,AML,Pakistan,Karachi
+wl000118,CARD,4330591266201570,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:46,Customer Care,Manual,Pakistan,Islamabad
+wl000119,CARD,4891775662056340,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:47,AML Team,CRM,Pakistan,RawalPindi
+wl000120,CARD,4204956121377300,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:48,Customer Care,External Feed,Pakistan,Quetta
+wl000121,CARD,4707986617706730,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:51,Customer Care,External Feed,Pakistan,Lahore
+wl000122,CARD,4054119986798070,low,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:54,Fraud Team,External Feed,Pakistan,Karachi
+wl000123,CARD,5951003076205450,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:56,AML Team,External Feed,Pakistan,Quetta
+wl000124,CARD,4801963045306930,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:57,Fraud Team,Manual,Pakistan,Lahore
+wl000125,CARD,5642364281319090,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:58,Fraud Team,AML,Pakistan,Lahore
+wl000126,CARD,5701765636004120,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 14:59,SOC,AML,Pakistan,Islamabad
+wl000127,CARD,5627365271727220,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:01,Fraud Team,AML,Pakistan,Sialkot
+wl000128,CARD,5974014890250390,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:02,Customer Care,AML,Pakistan,Lahore
+wl000129,CARD,4614933163735160,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:08,Customer Care,CRM,Pakistan,RawalPindi
+wl000130,CARD,4882603359101570,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:13,SOC,AML,Pakistan,Quetta
+wl000131,CARD,4558243017646440,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:18,AML Team,CRM,Pakistan,Islamabad
+wl000132,CARD,4539354358644960,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:23,Customer Care,CRM,Pakistan,RawalPindi
+wl000133,CARD,4495528938911900,low,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:30,AML Team,Manual,Pakistan,Lahore
+wl000134,CARD,4693792374740740,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:31,Customer Care,AML,Pakistan,Sialkot
+wl000135,CARD,4341678127782210,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:33,SOC,CRM,Pakistan,Islamabad
+wl000136,CARD,4666641106541130,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:39,Customer Care,AML,Pakistan,Quetta
+wl000137,CARD,4661963990767690,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:42,SOC,External Feed,Pakistan,Quetta
+wl000138,CARD,4391114281785220,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:44,Fraud Team,CRM,Pakistan,Lahore
+wl000139,CARD,5772459928161580,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:48,Customer Care,AML,Pakistan,Quetta
+wl000140,CARD,4666641106541130,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:49,AML Team,External Feed,Pakistan,Quetta
+wl000141,CARD,4171467741862560,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:55,SOC,Manual,Pakistan,Quetta
+wl000142,CARD,4983342337209480,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 15:56,SOC,External Feed,Pakistan,Islamabad
+wl000143,CARD,5080850960858740,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:00,SOC,Manual,Pakistan,Quetta
+wl000144,CARD,4998935449268310,low,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:03,Fraud Team,AML,Pakistan,Quetta
+wl000145,CARD,5648628720319540,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:08,Fraud Team,CRM,Pakistan,Islamabad
+wl000146,CARD,4832060385050640,low,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:09,SOC,External Feed,Pakistan,Karachi
+wl000147,CARD,5116162028123710,low,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:10,Fraud Team,Manual,Pakistan,Islamabad
+wl000148,CARD,5332470739201350,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:11,Fraud Team,External Feed,Pakistan,RawalPindi
+wl000149,CARD,4401659953006220,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:12,SOC,Manual,Pakistan,Quetta
+wl000150,CARD,5314986430098180,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:13,Fraud Team,Manual,Pakistan,Quetta
+wl000151,CARD,5627365271727220,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:14,Customer Care,CRM,Pakistan,RawalPindi
+wl000152,CARD,4833258486899930,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:15,AML Team,External Feed,Pakistan,RawalPindi
+wl000153,CARD,5562531355251050,low,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:21,Customer Care,Manual,Pakistan,Quetta
+wl000154,CARD,5650977539673790,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:22,AML Team,AML,Pakistan,Sialkot
+wl000155,CARD,5575692459375260,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:23,AML Team,AML,Pakistan,Islamabad
+wl000156,CARD,4679176651221500,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:26,SOC,CRM,Pakistan,RawalPindi
+wl000157,CARD,5083868889178790,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:28,Fraud Team,Manual,Pakistan,Islamabad
+wl000158,CARD,5974014890250390,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:31,AML Team,AML,Pakistan,Lahore
+wl000159,CARD,4204956121377300,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:32,AML Team,CRM,Pakistan,RawalPindi
+wl000160,CARD,4278681447394730,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:33,Customer Care,Manual,Pakistan,RawalPindi
+wl000161,CARD,5570836821444880,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:40,Fraud Team,External Feed,Pakistan,RawalPindi
+wl000162,CARD,4342643350271600,medium,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:43,AML Team,AML,Pakistan,Quetta
+wl000163,CARD,4805526965827100,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:44,Fraud Team,External Feed,Pakistan,Karachi
+wl000164,CARD,5228403595442940,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:46,AML Team,AML,Pakistan,Quetta
+wl000165,CARD,5945703943804030,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:47,Customer Care,External Feed,Pakistan,Quetta
+wl000166,CARD,5785758512686120,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:48,Fraud Team,CRM,Pakistan,Islamabad
+wl000167,CARD,5857086209593510,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 16:55,Fraud Team,Manual,Pakistan,Karachi
+wl000168,CARD,5343836404120910,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:00,SOC,External Feed,Pakistan,Quetta
+wl000169,CARD,5634108562884310,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:03,Customer Care,Manual,Pakistan,RawalPindi
+wl000170,CARD,4594284347955270,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:04,AML Team,CRM,Pakistan,Islamabad
+wl000171,CARD,4704686111457680,critical,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:14,Fraud Team,Manual,Pakistan,Lahore
+wl000172,CARD,5565198253092510,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:15,Fraud Team,External Feed,Pakistan,RawalPindi
+wl000173,CARD,5174811317653970,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:20,Fraud Team,CRM,Pakistan,Karachi
+wl000174,CARD,5729949387430270,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:24,Customer Care,AML,Pakistan,Sialkot
+wl000175,CARD,5329839542961840,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:27,Fraud Team,AML,Pakistan,Sialkot
+wl000176,CARD,4627136111554260,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:29,Fraud Team,CRM,Pakistan,Islamabad
+wl000177,CARD,5443270185106790,low,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:33,Customer Care,External Feed,Pakistan,RawalPindi
+wl000178,CARD,5658760366909670,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:34,AML Team,Manual,Pakistan,Islamabad
+wl000179,CARD,4531106092098190,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:40,SOC,AML,Pakistan,Sialkot
+wl000180,CARD,5906181205464750,critical,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:45,SOC,AML,Pakistan,RawalPindi
+wl000181,CARD,5857086209593510,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:46,SOC,CRM,Pakistan,Lahore
+wl000182,CARD,5990707550476810,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:52,AML Team,CRM,Pakistan,Sialkot
+wl000183,CARD,4846684550489260,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:54,SOC,External Feed,Pakistan,Sialkot
+wl000184,CARD,4597246657293410,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 17:57,AML Team,External Feed,Pakistan,Islamabad
+wl000185,CARD,4375243106903310,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:01,Customer Care,AML,Pakistan,Lahore
+wl000186,CARD,5497185948491020,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:09,AML Team,CRM,Pakistan,Quetta
+wl000187,CARD,5580119509271150,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:11,Fraud Team,AML,Pakistan,Islamabad
+wl000188,CARD,5146074555347050,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:12,Customer Care,CRM,Pakistan,Islamabad
+wl000189,CARD,5711964215226550,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:18,Customer Care,CRM,Pakistan,RawalPindi
+wl000190,CARD,4739389920457350,critical,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:19,SOC,AML,Pakistan,Lahore
+wl000191,CARD,4421140868250950,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:21,Customer Care,External Feed,Pakistan,Islamabad
+wl000192,CARD,5770348247710930,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:22,Fraud Team,AML,Pakistan,RawalPindi
+wl000193,CARD,5808806220722390,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:27,AML Team,Manual,Pakistan,RawalPindi
+wl000194,CARD,4940655782019040,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:33,Fraud Team,CRM,Pakistan,RawalPindi
+wl000195,CARD,5076502412095790,low,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:34,SOC,External Feed,Pakistan,Islamabad
+wl000196,CARD,5604765801856940,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:35,AML Team,Manual,Pakistan,Islamabad
+wl000197,CARD,4606940960035620,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:37,AML Team,Manual,Pakistan,Quetta
+wl000198,CARD,5972154064176920,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:40,Fraud Team,AML,Pakistan,Quetta
+wl000199,CARD,4206980420439400,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:41,AML Team,CRM,Pakistan,RawalPindi
+wl000200,CARD,5905072368876760,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:42,Customer Care,Manual,Pakistan,Sialkot
+wl000201,CARD,5577848728299790,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:43,Fraud Team,CRM,Pakistan,Quetta
+wl000202,CARD,4367746202582540,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:45,SOC,CRM,Pakistan,Quetta
+wl000203,CARD,5619237245018480,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:46,Customer Care,External Feed,Pakistan,Quetta
+wl000204,CARD,5250583334303110,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:48,SOC,AML,Pakistan,Karachi
+wl000205,CARD,4589714802632570,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:50,Customer Care,Manual,Pakistan,Lahore
+wl000206,CARD,5463122417974970,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:52,SOC,CRM,Pakistan,Quetta
+wl000207,CARD,4030569067447160,low,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:54,AML Team,Manual,Pakistan,Islamabad
+wl000208,CARD,4357438421503170,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:56,Customer Care,AML,Pakistan,Islamabad
+wl000209,CARD,4592342683441490,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 18:58,Customer Care,External Feed,Pakistan,Karachi
+wl000210,CARD,4017750954654080,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:01,Fraud Team,CRM,Pakistan,Karachi
+wl000211,CARD,4645257775478120,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:08,SOC,Manual,Pakistan,Quetta
+wl000212,CARD,5630900159446330,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:12,SOC,Manual,Pakistan,Karachi
+wl000213,CARD,5123920491060180,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:13,Fraud Team,Manual,Pakistan,Islamabad
+wl000214,CARD,5189705916118630,critical,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:14,Customer Care,External Feed,Pakistan,Lahore
+wl000215,CARD,5091508632181220,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:17,Customer Care,AML,Pakistan,Islamabad
+wl000216,CARD,5611594082154540,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:21,AML Team,CRM,Pakistan,Sialkot
+wl000217,CARD,5452354268744700,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:22,Fraud Team,Manual,Pakistan,Sialkot
+wl000218,CARD,5403339977180510,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:25,SOC,CRM,Pakistan,Lahore
+wl000219,CARD,5698416612374070,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:26,Fraud Team,External Feed,Pakistan,Karachi
+wl000220,CARD,5766270511579420,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:27,Customer Care,External Feed,Pakistan,Karachi
+wl000221,CARD,5919623419964330,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:28,Customer Care,External Feed,Pakistan,Lahore
+wl000222,CARD,5905072368876760,critical,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:29,SOC,External Feed,Pakistan,Karachi
+wl000223,CARD,4355610399529700,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:31,SOC,CRM,Pakistan,Lahore
+wl000224,CARD,5701765636004120,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:42,Fraud Team,External Feed,Pakistan,Islamabad
+wl000225,CARD,4023741678725680,medium,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:49,AML Team,AML,Pakistan,Lahore
+wl000226,CARD,4581467179576020,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:50,Customer Care,CRM,Pakistan,Islamabad
+wl000227,CARD,4448838425364620,medium,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:53,Fraud Team,CRM,Pakistan,Islamabad
+wl000228,CARD,4528669296627820,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:54,Fraud Team,AML,Pakistan,Sialkot
+wl000229,CARD,4025176298334770,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:56,AML Team,CRM,Pakistan,Quetta
+wl000230,CARD,4016481880442870,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 19:57,Fraud Team,External Feed,Pakistan,Lahore
+wl000231,CARD,5311703037637150,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:01,Fraud Team,Manual,Pakistan,Lahore
+wl000232,CARD,5915668633414110,low,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:04,Fraud Team,Manual,Pakistan,Islamabad
+wl000233,CARD,4082723184322250,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:11,Customer Care,AML,Pakistan,Lahore
+wl000234,CARD,5487401640052420,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:13,AML Team,Manual,Pakistan,Islamabad
+wl000235,CARD,4137230817214360,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:20,Fraud Team,Manual,Pakistan,Lahore
+wl000236,CARD,5317520716781120,low,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:25,SOC,CRM,Pakistan,Sialkot
+wl000237,CARD,4354940128974320,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:32,Fraud Team,CRM,Pakistan,Sialkot
+wl000238,CARD,5443270185106790,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:34,Fraud Team,External Feed,Pakistan,Islamabad
+wl000239,CARD,4956046618398260,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:41,Fraud Team,External Feed,Pakistan,Islamabad
+wl000240,CARD,4800230091561820,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:44,AML Team,AML,Pakistan,Lahore
+wl000241,CARD,5561844421829980,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:53,Fraud Team,AML,Pakistan,Quetta
+wl000242,CARD,4962712863917410,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:56,SOC,External Feed,Pakistan,Lahore
+wl000243,CARD,4419049663193140,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:57,Customer Care,CRM,Pakistan,Islamabad
+wl000244,CARD,4184254768182680,critical,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 20:59,Customer Care,Manual,Pakistan,Islamabad
+wl000245,CARD,5010651333872620,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:03,Customer Care,External Feed,Pakistan,Lahore
+wl000246,CARD,4721753540838660,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:05,SOC,CRM,Pakistan,Karachi
+wl000247,CARD,4269312163761820,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:08,SOC,AML,Pakistan,Quetta
+wl000248,CARD,5324826292518810,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:09,Fraud Team,AML,Pakistan,Quetta
+wl000249,CARD,4856728727601530,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:11,SOC,CRM,Pakistan,RawalPindi
+wl000250,CARD,4988942565290600,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:14,SOC,Manual,Pakistan,RawalPindi
+wl000251,CARD,5962440630624470,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:17,AML Team,External Feed,Pakistan,Lahore
+wl000252,CARD,5641605297516130,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:19,Customer Care,External Feed,Pakistan,Sialkot
+wl000253,CARD,4284993908926130,low,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:22,SOC,External Feed,Pakistan,Sialkot
+wl000254,CARD,5953506373118040,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:30,Customer Care,External Feed,Pakistan,Islamabad
+wl000255,CARD,5759876220234130,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:32,SOC,CRM,Pakistan,Quetta
+wl000256,CARD,5111615280988510,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:33,AML Team,Manual,Pakistan,Sialkot
+wl000257,CARD,4148652816850540,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:34,SOC,CRM,Pakistan,Sialkot
+wl000258,CARD,4016481880442870,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:37,SOC,AML,Pakistan,Lahore
+wl000259,CARD,5311703037637150,critical,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:40,Fraud Team,Manual,Pakistan,Quetta
+wl000260,CARD,5973711222990770,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:42,AML Team,Manual,Pakistan,Sialkot
+wl000261,CARD,4637780529240750,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:46,Customer Care,Manual,Pakistan,Quetta
+wl000262,CARD,4452455574696600,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:49,Customer Care,External Feed,Pakistan,Quetta
+wl000263,CARD,4391149830748200,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:51,Customer Care,AML,Pakistan,Quetta
+wl000264,CARD,5004010414596420,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:52,Fraud Team,CRM,Pakistan,Lahore
+wl000265,CARD,4882603359101570,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:55,SOC,Manual,Pakistan,Sialkot
+wl000266,CARD,5223955905992930,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:56,SOC,External Feed,Pakistan,Karachi
+wl000267,CARD,4304166241118600,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:58,Customer Care,AML,Pakistan,Islamabad
+wl000268,CARD,4882603359101570,critical,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 21:59,AML Team,Manual,Pakistan,Quetta
+wl000269,CARD,5827567043103850,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:00,Customer Care,Manual,Pakistan,Lahore
+wl000270,CARD,5177318063254310,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:02,Fraud Team,External Feed,Pakistan,RawalPindi
+wl000271,CARD,4574817006661550,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:03,Customer Care,AML,Pakistan,RawalPindi
+wl000272,CARD,5227837693898330,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:08,AML Team,CRM,Pakistan,RawalPindi
+wl000273,CARD,4327021648712060,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:12,SOC,AML,Pakistan,RawalPindi
+wl000274,CARD,4357438421503170,high,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:15,Customer Care,CRM,Pakistan,RawalPindi
+wl000275,CARD,4775677722660250,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:19,Fraud Team,External Feed,Pakistan,Karachi
+wl000276,CARD,4715534820128400,low,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:22,AML Team,Manual,Pakistan,Islamabad
+wl000277,CARD,5738302843959950,low,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:27,AML Team,Manual,Pakistan,Quetta
+wl000278,CARD,5296577242954310,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:32,Fraud Team,Manual,Pakistan,RawalPindi
+wl000279,CARD,5821374556114040,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:33,AML Team,AML,Pakistan,Lahore
+wl000280,CARD,4106987205061490,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:35,Customer Care,AML,Pakistan,Quetta
+wl000281,CARD,5303627924632030,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:39,SOC,CRM,Pakistan,Karachi
+wl000282,CARD,4927589551687400,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:41,Fraud Team,Manual,Pakistan,RawalPindi
+wl000283,CARD,4359966057798060,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:49,Fraud Team,AML,Pakistan,RawalPindi
+wl000284,CARD,4484002730086960,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:50,AML Team,Manual,Pakistan,Quetta
+wl000285,CARD,4825071461125450,high,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:52,AML Team,Manual,Pakistan,Lahore
+wl000286,CARD,4524013223423210,high,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:53,Fraud Team,Manual,Pakistan,Islamabad
+wl000287,CARD,4016934292913200,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:55,Fraud Team,AML,Pakistan,Quetta
+wl000288,CARD,5901495427707070,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:56,SOC,CRM,Pakistan,Lahore
+wl000289,CARD,5696325953278770,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:57,Fraud Team,AML,Pakistan,RawalPindi
+wl000290,CARD,5691128981231790,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:58,Customer Care,AML,Pakistan,Sialkot
+wl000291,CARD,4136497189241950,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 22:59,Customer Care,AML,Pakistan,Karachi
+wl000292,CARD,4174268414593320,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:05,SOC,CRM,Pakistan,Karachi
+wl000293,CARD,5817946954899520,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:06,Customer Care,CRM,Pakistan,Karachi
+wl000294,CARD,5643039429045880,critical,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:10,Customer Care,CRM,Pakistan,Sialkot
+wl000295,CARD,4045069176799350,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:11,Fraud Team,AML,Pakistan,Karachi
+wl000296,CARD,5000001529113710,low,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:20,AML Team,External Feed,Pakistan,RawalPindi
+wl000297,CARD,5034910740650040,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:22,Fraud Team,Manual,Pakistan,Quetta
+wl000298,CARD,5990707550476810,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:28,AML Team,Manual,Pakistan,Lahore
+wl000299,CARD,5276153966958320,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:33,AML Team,External Feed,Pakistan,Islamabad
+wl000300,CARD,5812147853907890,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:34,Fraud Team,CRM,Pakistan,Lahore
+wl000301,CARD,5676720957992700,critical,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:38,Fraud Team,Manual,Pakistan,Karachi
+wl000302,CARD,5307240787541810,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:41,SOC,CRM,Pakistan,Karachi
+wl000303,CARD,5947174648877190,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:45,SOC,CRM,Pakistan,Lahore
+wl000304,CARD,5521117908075950,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:48,SOC,AML,Pakistan,RawalPindi
+wl000305,CARD,4827718129826650,high,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:49,SOC,Manual,Pakistan,Islamabad
+wl000306,CARD,4809242875721580,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:50,Fraud Team,CRM,Pakistan,RawalPindi
+wl000307,CARD,4891775662056340,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/18/2026 23:52,Fraud Team,AML,Pakistan,Quetta
+wl000308,CARD,5812147853907890,medium,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:03,Customer Care,External Feed,Pakistan,Islamabad
+wl000309,CARD,5308761238595140,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:05,Fraud Team,CRM,Pakistan,Quetta
+wl000310,CARD,4785969691557920,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:08,Customer Care,CRM,Pakistan,RawalPindi
+wl000311,CARD,4415131528547810,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:10,Fraud Team,External Feed,Pakistan,Lahore
+wl000312,CARD,5117536170617130,critical,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:15,Customer Care,CRM,Pakistan,RawalPindi
+wl000313,CARD,5415298217392950,low,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:21,Customer Care,CRM,Pakistan,RawalPindi
+wl000314,CARD,4174268414593320,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:22,SOC,Manual,Pakistan,Lahore
+wl000315,CARD,4748453986289500,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:23,AML Team,CRM,Pakistan,Lahore
+wl000316,CARD,5508276817225770,critical,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:26,AML Team,Manual,Pakistan,Islamabad
+wl000317,CARD,5728975267722330,high,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:27,SOC,External Feed,Pakistan,Lahore
+wl000318,CARD,4468750635190360,medium,ADD,ACCOUNT_TAKEOVER,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:28,Customer Care,AML,Pakistan,Quetta
+wl000319,CARD,4927589551687400,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:29,Fraud Team,Manual,Pakistan,Quetta
+wl000320,CARD,5042271133228890,medium,ADD,MONEY_LAUNDERING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:30,SOC,External Feed,Pakistan,RawalPindi
+wl000321,CARD,4546027341514880,low,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:31,Customer Care,Manual,Pakistan,Sialkot
+wl000322,CARD,5491357759492990,critical,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:39,Customer Care,External Feed,Pakistan,Karachi
+wl000323,CARD,5524914168601340,high,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:48,Fraud Team,External Feed,Pakistan,Sialkot
+wl000324,CARD,5289731791286850,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:53,Customer Care,CRM,Pakistan,Lahore
+wl000325,CARD,5078263337389870,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 0:54,SOC,AML,Pakistan,RawalPindi
+wl000326,CARD,5281793406527750,medium,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:03,Fraud Team,Manual,Pakistan,RawalPindi
+wl000327,CARD,4629269335895130,medium,ADD,BLACKLISTED_MERCHANT,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:05,Fraud Team,AML,Pakistan,Lahore
+wl000328,CARD,5877347784858800,high,ADD,SUSPICIOUS_ACTIVITY,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:07,Fraud Team,CRM,Pakistan,Sialkot
+wl000329,CARD,5832582386870070,high,ADD,LOST_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:08,SOC,Manual,Pakistan,Quetta
+wl000330,CARD,4707986617706730,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:09,Fraud Team,Manual,Pakistan,RawalPindi
+wl000331,CARD,5627365271727220,high,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:10,SOC,CRM,Pakistan,Islamabad
+wl000332,CARD,4341678127782210,critical,ADD,TEST_TRANSACTION,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:11,Customer Care,External Feed,Pakistan,Lahore
+wl000333,CARD,5407581814124780,critical,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:13,AML Team,AML,Pakistan,RawalPindi
+wl000334,CARD,5564240082547800,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:15,AML Team,CRM,Pakistan,Lahore
+wl000335,CARD,5250583334303110,critical,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:17,Fraud Team,CRM,Pakistan,Karachi
+wl000336,CARD,4811390438303410,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:21,AML Team,CRM,Pakistan,Lahore
+wl000337,CARD,4941559450119290,high,ADD,COMPROMISED_DEVICE,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:22,SOC,External Feed,Pakistan,Karachi
+wl000338,CARD,4108907140140110,medium,ADD,PHISHING,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:25,Fraud Team,AML,Pakistan,Karachi
+wl000339,CARD,4562137213865890,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:27,Customer Care,AML,Pakistan,Karachi
+wl000340,CARD,4766608112600300,medium,ADD,VELOCITY_FRAUD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:35,Customer Care,CRM,Pakistan,Islamabad
+wl000341,CARD,4073033793375630,medium,ADD,STOLEN_CARD,Auto-generated fraud watchlist entry,ACTIVE,6/19/2026 1:39,SOC,CRM,Pakistan,Quetta
