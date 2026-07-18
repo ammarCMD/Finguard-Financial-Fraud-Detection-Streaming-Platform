@@ -109,6 +109,18 @@ This dashboard visualizes:
 
 It is built on the silver and gold tables in the Databricks environment, especially the customer, transaction, fraud watchlist, and alert datasets.
 
+## Screenshots
+
+The following images show the monitoring experience and the pipeline execution view in Databricks:
+
+![Overview dashboard](screenshots/overview%20dashboard.png)
+
+![Alerts dashboard](screenshots/alerts%20dashboard.png)
+
+![Transaction dashboard](screenshots/transaction%20dashboard.png)
+
+![Pipeline run](screenshots/pipeline%20run.png)
+
 ---
 
 ## Prerequisites
